@@ -1,0 +1,52 @@
+{
+  "books": {
+    "1": {
+      "book_id": "1",
+      "title": "rich dad poor dad",
+      "author": "Robert Kiyosaki",
+      "isbn": "011234567893",
+      "total_copies": 3,
+      "available_copies": 3,
+      "borrowed_by": []
+    },
+    "2": {
+      "book_id": "2",
+      "title": "Ancient India",
+      "author": "R.S. Sharma",
+      "isbn": "009878765783",
+      "total_copies": 5,
+      "available_copies": 5,
+      "borrowed_by": []
+    }
+  },
+  "users": {
+    "1": {
+      "user_id": "1",
+      "name": "Kavya",
+      "email": "kavya8987@gmail.com",
+      "phone": "0987654321",
+      "borrowed_books": [],
+      "registration_date": "2025-08-23T23:47:10.512395",
+      "total_late_fees": 0.0
+    },
+    "2": {
+      "user_id": "2",
+      "name": "sher",
+      "email": "sher345@gmail.com",
+      "phone": "345678909",
+      "borrowed_books": [],
+      "registration_date": "2025-08-23T23:47:56.864094",
+      "total_late_fees": 0.0
+    }
+  },
+  "borrow_records": [
+    {
+      "user_id": "1",
+      "book_id": "1",
+      "borrow_date": "2025-08-23T23:51:59.648130",
+      "due_date": "2025-09-06T23:51:59.648130",
+      "return_date": "2025-08-23T23:52:11.072085",
+      "late_fee": 0.0
+    }
+  ]
+}
